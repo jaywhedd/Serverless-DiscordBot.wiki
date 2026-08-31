@@ -1,32 +1,20 @@
-# Goals & Diary
+# Discord Leaderboard Bot — AWS Cloud Engineering Project
 
-## Goals
+A serverless Discord bot on AWS where users award each other accolades that build weekly and lifetime credit totals. Built with Python, Lambda, API Gateway, DynamoDB, and EventBridge — command-driven interactions run through API Gateway, while a weekly scheduled job finalizes the leaderboard and automatically assigns rank roles (#1, #2, #3) via the Discord API. Runs entirely within AWS free tier.
 
-- Build a working serverless Discord bot end-to-end on AWS within the application deadline
-- Demonstrate core cloud engineering skills: event-driven compute, API security, IAM, secrets management, observability
-- Stay within AWS free tier for the entire build
-- (Stretch) Rebuild the infrastructure in Terraform as a second pass to demonstrate IaC
+## Overview
 
-## Diary
+Users give each other accolades (e.g. "MVP", "Most Kills") worth different point values. Points accumulate as weekly and lifetime credits. At the end of each week, an automated job calculates final standings and assigns rank roles to the top users, then resets the weekly count for the next cycle.
 
-Log entries here as you build — one entry per session. Keeping this updated is itself a good habit to show: it proves iterative progress rather than a single last-minute push.
+Two separate Lambda trigger types are used — API Gateway for real-time commands, and EventBridge for the weekly scheduled job — to demonstrate a fuller range of event-driven AWS patterns than a single-trigger bot would.
 
-### Template for new entries
+## Pages
 
-```
-### [Date]
-**Worked on:** 
-**Progress:** 
-**Blockers/issues:** 
-**Next up:** 
-```
-
-### Example entry
-
-### 2026-08-31
-**Worked on:** Project planning, architecture design, Miro board
-**Progress:** Finalized bot concept (points/leaderboard with weekly accolades), designed DynamoDB schema, mapped out command path and weekly finalize path
-**Blockers/issues:** None yet — still in planning phase
-**Next up:** Create Discord application, get Bot Token + Public Key
-
-Back to [[Home]]
+- **[[Architecture]]** — system design, the two data flows (command path and weekly finalize path), and the DynamoDB data model
+- **[[Commands]]** — the bot's slash commands and what each one does
+- **[[Tools & Setup]]** — required and optional tools, libraries, and AWS services needed to build this
+- **[[Cost Breakdown]]** — expected AWS free tier usage and monthly cost estimate
+- **[[Security]]** — validation and security measures protecting the bot
+- **[[Build Steps]]** — step-by-step build order from Discord app creation to deployment
+- **[[Scope & Stretch Goals]]** — what's intentionally out of scope for v1, and planned future enhancements
+- **[[Goals & Diary]]** — project goals and a running build log/diary of progress
