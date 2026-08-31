@@ -5,11 +5,11 @@
 
 - Learn the AWS console
 
--Brainstorm potential project ideas
+- Brainstorm potential project ideas
 
--went with discord bot something familiar I've used before
+- went with discord bot something familiar I've used before
 
--Began the planning process around the project. **I did this by:**
+- Began the planning process around the project. **I did this by:**
    - discovering the tools I need to build it
    - learning the services which must be used on AWS
    - checking on the platform I need to use of discord
