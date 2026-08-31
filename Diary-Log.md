@@ -16,5 +16,16 @@
    - Breakdown the type of bot I want to build 
    - based of the break down I cross-check securities for the bot and initialized an architecture for it check [[Architecture]] for it
    - Aswell as through the course of a couple days planned and created this wiki on how I would build this project
+- Codebase:
+ Began building the venv(virtual environtment) and added what i needed added packages which is used
+  - Scripts which brought along all the dependencies need which are:
+
+   - `boto3` 1.43.83 — AWS SDK, needed for DynamoDB/SSM calls from the Lambdas
+
+   - `PyNaCl` 1.6.2 — provides the `nacl` module, needed for Ed25519 signature verification
+
+   - `requests` 2.34.2 — needed for calling Discord's REST API
+
+   - Plus their transitive dependencies (botocore, urllib3, certifi, cffi, etc.) which pip pulled in automatically
 
 ## Log 2
