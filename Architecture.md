@@ -27,5 +27,5 @@
     handler.py             # EventBridge entrypoint
     roles.py               # assign/remove rank roles
     announcement.py        # build + post weekly embed
-scripts/
-  register_commands.py     # one-time slash command registration```
+scripts/ 
+  register_commands.py     # one-time slash command registration ```
