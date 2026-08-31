@@ -1,4 +1,3 @@
-# Scope & Stretch Goals
 
 ## Out of scope for v1
 
