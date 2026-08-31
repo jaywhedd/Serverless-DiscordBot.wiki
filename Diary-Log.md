@@ -2,9 +2,13 @@
 ## Log 1 on 31/08
  - There are previous logs I would like to add among this but were made before I created this wiki.
  So, if we start within the beginning of this project a breakdown of steps I did was:
+
 - Learn the AWS console
+
 -Brainstorm potential project ideas
+
 -went with discord bot something familiar I've used before
+
 -Began the planning process around the project. **I did this by:**
    - discovering the tools I need to build it
    - learning the services which must be used on AWS
