@@ -1,8 +1,8 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Commands</h1>
+<!--StartFragment--><html><head></head><body><h1>Potential Commands</h1>
 
-Potential Command | Description
+Command | Description
 -- | --
 /accolade @user category | Award points to a user based on the accolade category (e.g. "MVP", "Most Kills")
 /leaderboard | View current mid-week standings
