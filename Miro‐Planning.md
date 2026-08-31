@@ -1,1 +1,0 @@
-https://miro.com/app/board/uXjVHtpPUHc=/?share_link_id=519852016170
