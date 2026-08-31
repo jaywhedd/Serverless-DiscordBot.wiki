@@ -13,7 +13,7 @@ Secrets Manager | No free tier | 1–2 secrets (skip if using SSM) | ~$0.40–0.
 
 
 <p><strong>Estimated total: $0/month</strong>, using SSM Parameter Store instead of Secrets Manager.</p>
-<p>The main cost risk isn't this project — it's leaving something like RDS or an ALB (from an earlier 3-tier app idea) running idle. Everything in this bot's architecture scales to zero when not in use.</p>
+<p>The main cost risk isn't this project, it's leaving something like RDS or an ALB (from an earlier 3-tier app idea) running idle. Everything in this bot's architecture scales to zero when not in use.</p>
 <p>Back to [[Home]]</p></body></html><!--EndFragment-->
 </body>
 </html>
