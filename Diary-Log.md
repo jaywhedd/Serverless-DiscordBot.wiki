@@ -1,4 +1,4 @@
--** logs my thought process throughout building this project **
+# ** logs my thought process throughout building this project **
 ## Log 1 on 31/08
  - There are previous logs I would like to add among this but were made before I created this wiki.
  So, if we start within the beginning of this project a breakdown of steps I did was:
