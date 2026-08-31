@@ -20,12 +20,14 @@
  Began building the venv(virtual environtment) and added what i needed added packages which is used
   - Scripts which brought along all the dependencies need which are:
 
-   - `boto3` 1.43.83 — AWS SDK, needed for DynamoDB/SSM calls from the Lambdas
+    - `boto3` 1.43.83 — AWS SDK, needed for DynamoDB/SSM calls from the Lambdas
 
-   - `PyNaCl` 1.6.2 — provides the `nacl` module, needed for Ed25519 signature verification
+    - `PyNaCl` 1.6.2 — provides the `nacl` module, needed for Ed25519 signature verification
 
-   - `requests` 2.34.2 — needed for calling Discord's REST API
+    - `requests` 2.34.2 — needed for calling Discord's REST API
 
-   - Plus their transitive dependencies (botocore, urllib3, certifi, cffi, etc.) which pip pulled in automatically
+    - Plus their transitive dependencies (botocore, urllib3, certifi, cffi, etc.) which pip pulled in automatically
+  - Starting a source root/package
+
 
 ## Log 2
