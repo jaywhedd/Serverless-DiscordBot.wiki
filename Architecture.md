@@ -5,7 +5,8 @@
 <img width="1908" height="1178" alt="image" src="https://github.com/user-attachments/assets/0cc56d47-0fe7-4edd-a7d1-79c5ca52621f" />
 
 # Source Root of the project's layout plan
-```rankerbot/
+```
+  rankerbot/
   __init__.py
   common/
     __init__.py
