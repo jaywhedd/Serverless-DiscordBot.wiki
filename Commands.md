@@ -9,7 +9,7 @@ Command | Description
 /credits @user | Check a user's weekly and lifetime totals
 
 
-<p>Accolades are given manually by other users rather than pulled automatically from game data — see [[Scope &amp; Stretch Goals]] for why.</p>
+<p>Accolades are given manually by other users rather than pulled automatically from game data see [[Scope &amp; Stretch Goals]] for why.</p>
 <p>Back to [[Home]]</p></body></html><!--EndFragment-->
 </body>
 </html>
