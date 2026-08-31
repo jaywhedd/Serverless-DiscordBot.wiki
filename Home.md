@@ -18,4 +18,4 @@ Two separate Lambda trigger types are used such as API Gateway for real-time com
 - **[[Build Steps]]** - step-by-step build order from Discord app creation to deployment
 - **[[Scope & Stretch Goals]]** - what's intentionally out of scope for v1, and planned future enhancements
 - **[[Diary Log]]** - a running build log/diary of progress
-- **[[Goals]]** -lists of goals and futures goals id like to add
+- **[[Planning]]** - Link to miroboard with the plans of how I broke down the project
