@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>Commands</h1>
 
-Command | Description
+Potential Command | Description
 -- | --
 /accolade @user category | Award points to a user based on the accolade category (e.g. "MVP", "Most Kills")
 /leaderboard | View current mid-week standings
