@@ -12,7 +12,7 @@ Two separate Lambda trigger types are used such as API Gateway for real-time com
 
 - **[[Architecture]]** - system design, the two data flows (command path and weekly finalize path), and the DynamoDB data model
 - **[[Commands]]** - the bot's slash commands and what each one does
-- **[[Tools & Setup]]** — required and optional tools, libraries, and AWS services needed to build this
+- **[[Tools & Setup]]** - required and optional tools, libraries, and AWS services needed to build this
 - **[[Cost Breakdown]]** - expected AWS free tier usage and monthly cost estimate
 - **[[Security]]** - validation and security measures protecting the bot
 - **[[Build Steps]]** - step-by-step build order from Discord app creation to deployment
