@@ -27,11 +27,11 @@
 
 ## Optional
 
-- **AWS SAM CLI** — local build/test/deploy instead of console
-- **python-dotenv** — manage local env vars while testing
-- **DynamoDB** — needed once the bot stores/remembers credits
-- **SSM Parameter Store** — needed once secrets move out of code
-- **Postman or curl** — manual endpoint testing before wiring up Discord
+- **AWS SAM CLI** - local build/test/deploy instead of console
+- **python-dotenv** - manage local env vars while testing
+- **DynamoDB** - needed once the bot stores/remembers credits
+- **SSM Parameter Store** - needed once secrets move out of code
+- **Postman or curl** - manual endpoint testing before wiring up Discord
 
 ## Tech-Stack
 - **Miro** - check [[Planning]] for miroboard
