@@ -1,5 +1,5 @@
 **logs my thought process throughout building this project**
-## Log 1 on 31/08
+## Log 1 on 31/08/26
  - There are previous logs I would like to add among this but were made before I created this wiki.
  So, if we start within the beginning of this project a breakdown of steps I did was:
 
@@ -30,4 +30,15 @@
   - Starting a source root/package
 
 
-## Log 2
+## Log 2 01/09/26
+- Today i began with adding and editing my Taskboard for issues on github and learning how to use the issues board on github
+   - added new To-Do Issues
+   - created and added new sub-issues
+   - completed and updated tasks statuses + labels
+- For the **codebase:** 
+Since i was building on my campus device and not personal i had to create a requirements txt to enable my virtual environment.
+  - also built more file order for common pacakge.
+  - aswell bugfixed my shh key verfication where git hub was confusing my home device and my campus device by not verifying my commits on        either.
+- Last documentised by to-do over the course of the week. 
+
+## Log 3
