@@ -1,4 +1,4 @@
-# Discord Leaderboard Bot — AWS Cloud Engineering Project
+# Discord Leaderboard Bot - AWS Cloud Engineering Project
 
 A serverless Discord bot on AWS where users award each other accolades that build weekly and lifetime credit totals. Built with Python, Lambda, API Gateway, DynamoDB, and EventBridge with command-driven interactions run through API Gateway, while a weekly scheduled job finalizes the leaderboard and automatically assigns rank roles (#1, #2, #3) via the Discord API. Runs entirely within AWS free tier.
 
