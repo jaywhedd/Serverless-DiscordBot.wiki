@@ -41,4 +41,10 @@ Since i was building on my campus device and not personal i had to create a requ
   - aswell bugfixed my shh key verfication where git hub was confusing my home device and my campus device by not verifying my commits on        either.
 - Last documentised by to-do over the course of the week. 
 
-## Log 3
+## Log 3 for both 02/09/26 and 03/09/26
+- for both days i focused on structuring the source root of the project to figure out what files ill be creating and where they should live.
+- also tweaked the issues-taskboard adding and updating the tickets 
+- began stubbing on the common folder, just to establish a skeleton for my code to see how it should be excuted without heavy testing.
+-also begain on making notes on where i should start with the aws console which are Dynamo and ssm
+
+## Log 4 
