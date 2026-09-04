@@ -56,3 +56,4 @@ Since i was building on my campus device and not personal i had to create a requ
   - so test out the discord and lambda is working i got advice from a friend to test it out first before committing to everything so i need to do a simple end to end integration of a "hello world" command, this proves the bot can authenticate, communicate with lambda over the internet
            - began the coding in the verify and handlers for this 
   - as well as i updated my securties for the project and added a gitnore execute
+  - Finally committed the signatures for ssm paraments and ping handler and begining of lambda.zip  
