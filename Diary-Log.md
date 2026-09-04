@@ -50,3 +50,4 @@ Since i was building on my campus device and not personal i had to create a requ
 ## Log 4 04/09/2026
 - Kinda Standing on business today did alot on the taskboard creating the all the futures tickets i need to complete( don tneed to complete it today) did this to be able to meet my time-goal requirements , added tickets for all my packages in my project.
 - Today ultimately starting on aws set up for Dynamo and SSM parameters, then begining to code on my common folder package.
+  - began with coding the points for accolades in config.py so i can create the dynamo table
