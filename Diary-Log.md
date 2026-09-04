@@ -48,6 +48,5 @@ Since i was building on my campus device and not personal i had to create a requ
 - also began on making notes on where i should start with the AWS console which are Dynamo and ssm you can find more info on here [[Planning]]
 
 ## Log 4 04/09/2026
-- Kinda Standing on business today did alot on the taskboard creating the all the futures tickets i need to complete( don tneed to complete it today)
-  did this to be able to meet my time-goal requirements , add i=tickets for all my packages in my project.
+- Kinda Standing on business today did alot on the taskboard creating the all the futures tickets i need to complete( don tneed to complete it today) did this to be able to meet my time-goal requirements , add i=tickets for all my packages in my project.
 - Today ultimately starting on aws set up for Dynamo and SSM parameters, then begining to code on my common folder package.
