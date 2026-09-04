@@ -57,3 +57,5 @@ Since i was building on my campus device and not personal i had to create a requ
            - began the coding in the verify and handlers for this 
   - as well as i updated my securties for the project and added a gitnore execute
   - Finally committed the signatures for ssm paraments and ping handler and begining of lambda.zip  
+
+##Log 5
