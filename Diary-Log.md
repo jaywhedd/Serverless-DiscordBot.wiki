@@ -58,7 +58,7 @@ Since i was building on my campus device and not personal i had to create a requ
   - as well as i updated my securties for the project and added a gitnore execute
   - Finally committed the signatures for ssm paraments and ping handler and begining of lambda.zip  
 
-##Log 5 07/09/2026
+## Log 5 07/09/2026
 - Today i continued the bot test server to test deployment of my aws console work and it succeeded!
   - began with creating a lambada function, then created a Api gateway for the discord bot
   - also added to the discord developer tools by setting the endpoints and Autho for my bot .
@@ -67,3 +67,5 @@ Since i was building on my campus device and not personal i had to create a requ
 - Now i plan on adding script build for lambda so u i dont need to manually zip them into the console every time i add or change commands.
 - now i need to intergrade my bot logic i have prepared for my bot to do !!
 - also bug fixed my IAM role region which caused a error in deployed for bot.
+
+## Log 6
