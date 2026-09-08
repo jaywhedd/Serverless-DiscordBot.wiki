@@ -68,4 +68,7 @@ Since i was building on my campus device and not personal i had to create a requ
 - now i need to intergrade my bot logic i have prepared for my bot to do !!
 - also bug fixed my IAM role region which caused a error in deployed for bot.
 
-## Log 6
+## Log 6 08/09/2026
+- Today im focusing on doing the skeleton for the rest of the work that is needed to begin my bot logical 
+- Closing tickets from my other that have been completing.
+- not much work done today.
