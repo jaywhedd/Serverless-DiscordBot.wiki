@@ -78,3 +78,10 @@ command registered and responding live. Fixed an IAM policy region mismatch
 - Today im focusing on doing the skeleton for the rest of the work that is needed to begin my bot logical 
 - Closing tickets from my other that have been completing.
 - not much work done today.
+
+## Log 7 11/09/2026
+-The final sprint of the project is being done!! been of doing documentisation and dealing with sprain in my wrist. but now back to business.
+ - Today i finalised my bot logic and began coding the tables on dynamodb.
+ - Also decided to code and implement the structure of the project commands added parse and validate Discord interaction options, enforce daily accolade limits, update weekly credits, and return user-friendly command responses.
+ - Also implemented the configs. used in the project to register my commands for discord.
+ - Also established the gateways connection for the commands for the lambada so that the commands are useable as slash commands
