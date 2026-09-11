@@ -67,12 +67,12 @@ Since i was building on my campus device and not personal i had to create a requ
 - Now i plan on adding script build for lambda so u i dont need to manually zip them into the console every time i add or change commands.
 - now i need to intergrade my bot logic i have prepared for my bot to do !!
 - also bug fixed my IAM role region which caused a error in deployed for bot.
-**Worked on:** Hello-world /ping integration test end-to-end
-**Progress:** Full pipeline working — Discord PING handshake verified, /ping 
+- **Worked on:** Hello-world /ping integration test end-to-end
+- **Progress:** Full pipeline working Discord PING handshake verified, /ping 
 command registered and responding live. Fixed an IAM policy region mismatch 
-(af-south-1 vs eu-north-1) that was blocking SSM access.
-**Blockers/issues:** IAM policy ARN region mismatch, resolved via CloudWatch Logs debugging
-**Next up:** Implement /accolade, /leaderboard, /credits commands with real DynamoDB logic
+ that was blocking SSM access.
+- **Blockers/issues:** IAM policy ARN region mismatch, resolved via CloudWatch Logs debugging
+- **Next up:** Implement /accolade, /leaderboard, /credits commands with real DynamoDB logic
 
 ## Log 6 08/09/2026
 - Today im focusing on doing the skeleton for the rest of the work that is needed to begin my bot logical 
