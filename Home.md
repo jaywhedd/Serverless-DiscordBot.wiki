@@ -1,10 +1,20 @@
 # Discord Leaderboard Bot - AWS Cloud Engineering Project
 
-A serverless Discord bot on AWS where users award each other accolades that build weekly and lifetime credit totals. Built with Python, Lambda, API Gateway, DynamoDB, and EventBridge with command-driven interactions run through API Gateway, while a weekly scheduled job finalizes the leaderboard and automatically assigns rank roles (#1, #2, #3) via the Discord API. Runs entirely within AWS free tier.
+A serverless Discord bot on AWS where users award each other accolades that build weekly credit total. Built with Python, Lambda, API Gateway, DynamoDB, and EventBridge with command-driven interactions run through API Gateway, while a weekly scheduled job finalizes the leaderboard and automatically assigns rank roles (#1, #2, #3) via the Discord API. Runs entirely within AWS free tier.
+ex.- The bot does not have a limited pool of credits.
+
+- Credits are generated when an accolade is awarded.
+
+- Each accolade has a configured value:
+
+  - MVP: 10 credits
+  - Play of the game: 8 credits
+  - Team Player: 3 credits
+
 
 ## Overview
 
-Users give each other accolades (e.g. "MVP", "Most Kills") worth different point values. Points accumulate as weekly and lifetime credits. At the end of each week, an automated job calculates final standings and assigns rank roles to the top users, then resets the weekly count for the next cycle.
+Users give each other accolades (e.g. "MVP", "Most Kills") worth different point values. Points accumulate as weekly credits. At the end of each week, an automated job calculates final standings and assigns rank roles to the top users, then resets the weekly count for the next cycle.
 
 Two separate Lambda trigger types are used such as API Gateway for real-time commands, and EventBridge for the weekly scheduled job to demonstrate a fuller range of event-driven AWS patterns than a single-trigger bot would.
 
