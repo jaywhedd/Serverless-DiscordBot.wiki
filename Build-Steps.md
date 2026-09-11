@@ -10,5 +10,7 @@
 8. **Secure secrets** - move the bot token and public key into SSM Parameter Store
 9. **Test end-to-end** - trigger commands in a test server, debug via CloudWatch Logs
 10. **Add the weekly finalize Lambda** - triggered by an EventBridge cron rule, calculates final ranks and calls the Discord REST API to assign rank roles, then resets weekly credits
+## Mock Discord Test
+- Created a small bot test for project just see how it works a simple slash command called "PING" and bot should respond with "PONG", it worked now the bridges have been made i just need to add my specific bot logic of what i need to implemented
 
 Back to [[Home]]
