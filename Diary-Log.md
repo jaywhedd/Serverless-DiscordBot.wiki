@@ -85,3 +85,4 @@ command registered and responding live. Fixed an IAM policy region mismatch
  - Also decided to code and implement the structure of the project commands added parse and validate Discord interaction options, enforce daily accolade limits, update weekly credits, and return user-friendly command responses.
  - Also implemented the configs. used in the project to register my commands for discord.
  - Also established the gateways connection for the commands for the lambada so that the commands are useable as slash commands
+-Dispatch accolade, credits, and leaderboard interactions to their handlers, standardize API Gateway responses, and register the new guild command definitions using configured accolade categories. Update finalize documentation to clarify weekly credit resets.
