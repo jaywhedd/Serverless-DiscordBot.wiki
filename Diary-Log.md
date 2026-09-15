@@ -79,7 +79,7 @@ command registered and responding live. Fixed an IAM policy region mismatch
 - Closing tickets from my other that have been completing.
 - not much work done today.
 
-## Log 7 14/09/2026
+## Log 7 11/09/2026
 -The final sprint of the project is being done!! been of doing documentisation and dealing with sprain in my wrist. but now back to business.
  - Today i finalised my bot logic and began coding the tables on dynamodb.
  - Also decided to code and implement the structure of the project commands added parse and validate Discord interaction options, enforce daily accolade limits, update weekly credits, and return user-friendly command responses.
@@ -87,10 +87,17 @@ command registered and responding live. Fixed an IAM policy region mismatch
  - Also established the gateways connection for the commands for the lambada so that the commands are useable as slash commands
 - Dispatch accolade, credits, and leaderboard interactions to their handlers, standardize API Gateway responses, and register the new guild command definitions using configured accolade categories. Update finalize documentation to clarify weekly credit resets.
 
-## Log 8 15/09/2026
+## Log 8 14/09/2026
+- The finish line is right there and it's time for me complete this project!!
+  - finally finished the code from all my stubbing in finalized lambda
+  - created event bridge, and new finalize lambda roles and functions.
+  - updated my local .zip deployment for lambda
+- Tested my bot and its features and works well had to set up my Discord developer Tools an make my server a community to gain access to role_ids
+
+## Log 9 15/09/2026
 - Final log 
-  - Updated the documents and read me with lastest updates
+  - Updated the documents and read me with latest updates
   - create a short presentation 
-  - filming of youtube video
+  - filming of YouTube video
 ### Final Thoughts:
 - I really enjoyed the creation of the project and my first time ever utilizing cloud services was an exciting journey but i ask myself? would i do something different?? The question is yes I'd love to advance my project and potential start using credits on aws console to just explore that side of the AWS console, initially i planned of making it more advanced and adding more securities and table with bigger features but that would cost more money and would have need more credits haha.. but for my final statement this was a fun journey abit crazy at times trying to remember all the new concepts learnt along the way but I am PROUD!!
