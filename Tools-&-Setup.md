@@ -38,5 +38,7 @@
 - **Vscode** - Built on
 - **AWS console** - Services used
 - **Github** - holder of repository
-- **YouTube** - build create visual demo 
+- **YouTube** - build create visual demo
+- **Canva** - slides
+- **Loom** - record video/screen 
 
