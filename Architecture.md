@@ -6,27 +6,28 @@
 
 # Source Root of the project's layout plan
 ```
-  rankerbot/
-  __init__.py
-  common/
-    __init__.py
-    config.py            # category point values, table name, constants
-    ssm.py                # SSM Parameter Store helpers
-    dynamo.py             # DynamoDB Credits table helpers
-    discord_client.py     # Discord REST API wrapper (roles, post message)
-  command_lambda/
-    __init__.py
-    handler.py             # API Gateway entrypoint, routes slash commands
-    verify.py              # Ed25519 signature + timestamp freshness checks
-    commands/
-      __init__.py
-      accolade.py
-      leaderboard.py
-      credits.py
-  finalize_lambda/
-    __init__.py
-    handler.py             # EventBridge entrypoint
-    roles.py               # assign/remove rank roles
-    announcement.py        # build + post weekly embed
-scripts/ 
-  register_commands.py     # one-time slash command registration ```
+  Serverless-DiscordBot/
+├─ rankerbot/
+│  ├─ __init__.py
+│  ├─ command_lambda/          # Command Lambda (API Gateway → Discord interaction handler)
+│  │  ├─ handler.py            #   entrypoint: signature check, PING handshake, command routing
+│  │  ├─ verify.py             #   Ed25519 signature + timestamp freshness verification
+│  │  └─ command/
+│  │     ├─ accolade.py        #   /accolade
+│  │     ├─ credits.py         #   /credits
+│  │     └─ leaderboard.py     #   /leaderboard
+│  ├─ finalize_lambda/         # Finalize Lambda (EventBridge weekly cron)
+│  │  ├─ handler.py            #   entrypoint: snapshot, resume, orchestrate weekly reset
+│  │  ├─ announcement.py       #   builds/posts the winner embed
+│  │  └─ roles.py              #   removes/assigns rank roles
+│  └─ common/
+│     ├─ config.py             #   constants, accolade categories, param paths
+│     ├─ discord_client.py     #   Discord REST API wrapper (bot token auth, 429 retries)
+│     ├─ dynamo.py             #   DynamoDB access (Credits + DailyAccolades)
+│     └─ ssm.py                #   secrets fetched from SSM Parameter Store
+├─ scripts/
+│  └─ register_commands.py     # one-off slash-command registration helper
+├─ tests/                      # pytest test suite for all modules/behaviours
+├─ requirements.txt
+├─ LICENSE                     # MIT
+└─ README.md
