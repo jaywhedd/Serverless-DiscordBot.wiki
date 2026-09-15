@@ -17,6 +17,8 @@
 - API Gateway
 - IAM
 - CloudWatch Logs
+- Event Bridge Scheduler
+- DynamoDB
 
 **Discord**
 - Discord account + test server
